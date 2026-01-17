@@ -4,7 +4,7 @@ Engineer-in-progress with a passion for **scalable systems**, **efficient archit
 
 ---
 
-## ⚡ Legacy Projects
+### Legacy Projects
 Projects **up to 2025** are archived on my old GitHub account: [nap3-za](https://github.com/nap3-za).
 
 ---
